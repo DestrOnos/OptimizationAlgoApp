@@ -2,7 +2,7 @@
 
 A Python desktop application for planning and optimizing electric vehicle (EV) charging station infrastructure across Moroccan cities using nine operations research algorithms.
 
-Built as an academic project at **École Mohammadia d'Ingénieurs (EMI)**, Casablanca.
+Built as an academic project at **École Mohammadia d'Ingénieurs (EMI)**, Rabat.
 
 ---
 
